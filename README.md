@@ -24,5 +24,4 @@ i love my awesome group /p
 
 ✦ ₊꒷꒦︶︶︶ ୨୧ ︶︶︶꒷꒦ෆ
 
-
-bye this is a wip
+https://colormytree.me/2026/01M96TKX93DDPH1FBT51RH60WG
