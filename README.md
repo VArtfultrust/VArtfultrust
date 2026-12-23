@@ -1,4 +1,4 @@
-<img width="800" height="800" alt="Untitled155_20261223100407" src="https://github.com/user-attachments/assets/03359d41-b5dd-45b7-bb07-d2f2aa052907" />
+<img width="400" height="400" alt="Untitled155_20261223100407" src="https://github.com/user-attachments/assets/03359d41-b5dd-45b7-bb07-d2f2aa052907" />
 
 
  >  &emsp;[atabook](https://maowwie.atabook.org/)
