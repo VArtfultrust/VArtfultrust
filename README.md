@@ -10,15 +10,9 @@
   <sub>
 
   &emsp;&emsp;&emsp;
+  
   &emsp;&emsp;~&emsp;&emsp;[color my tree now](https://colormytree.me/2026/01M96TKX93DDPH1FBT51RH60WG)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
   <img width="28" height="28"
   alt="6ceef49a7733c32be143fc8111392312"
   src="https://github.com/user-attachments/assets/89ad6755-23c9-434a-b6b0-f4ba95c7c74c" />
  
-  <img width="350" height="350"
-  alt="Untitled331_20261207195637"
-  src="https://github.com/user-attachments/assets/f8815379-0ce2-4b5e-8fa2-c1d3245efb72" />
-
-  <img width="400" height="62"
-  alt="Untitled346_20261215170059"
-  src="https://github.com/user-attachments/assets/48f6d014-a2e3-4c12-b2bd-6f743a8ff390" />
