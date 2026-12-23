@@ -1,12 +1,4 @@
-  &emsp;<image width="400" height="62"
-  alt="image (4)"
-  src="https://github.com/user-attachments/assets/425b7e88-e47a-43b3-aa97-45b5b71d4cca" />
 
-
-  ;: &emsp;&emsp;
-  <sub>
-  <img width="25" height="25"
-  alt="Untitled333_20261207195547"
   src="https://github.com/user-attachments/assets/274e77ff-9b6c-429e-af26-95393ff57f8b" />
   &emsp;[atabook](https://maowwie.atabook.org/)
   &emsp; ♡ &emsp;
