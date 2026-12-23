@@ -3,9 +3,7 @@
   &emsp;[atabook](https://maowwie.atabook.org/)
   &emsp; ♡ &emsp;
   [straw](https://maowog.straw.page/)&emsp;
-  <img width="28" height="28"
-  alt="Untitled332_20261207195224"
-  src="https://github.com/user-attachments/assets/523b83ee-3790-4af8-bc45-eb4583f2c3c4" />
+  
 
   <sub>
 
